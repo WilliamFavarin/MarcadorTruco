@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MarcadorTruco</string>
+    <string name="Titulo1">Marcador de Pontos</string>
+    <string name="jogador_1">Jogador #1</string>
+    <string name="_1Ponto">+1</string>
+    <string name="_3Pontos">+3</string>
+    <string name="_6Pontos">+6</string>
+    <string name="_9Pontos">+9</string>
+    <string name="_12Pontos">+12</string>
+    <string name="jogador_2">Jogador #2</string>
+    <string name="hist_de_jogadas">Hist. de Jogadas</string>
+    <string name="zerar_hist_rico">Zerar Histórico</string>
+    <string name="informar_nomes">Informar Nomes</string>
+    <string name="_00Ponto">00</string>
+    <string name="voltar">Voltar</string>
+    <string name="confirmar">Confirmar</string>
+</resources>

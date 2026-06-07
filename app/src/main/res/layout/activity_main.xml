@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/Titulo1"
+        android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvP1Name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="2dp"
+        android:text="@string/jogador_1"
+        app:layout_constraintEnd_toStartOf="@+id/tvP1Pontos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitulo" />
+
+    <TextView
+        android:id="@+id/tvP1Pontos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/_00Ponto"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvP1Name"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitulo"
+        tools:text="Pontos" />
+
+    <Button
+        android:id="@+id/btnP1_1"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP1_1OnClick"
+        android:text="@string/_1Ponto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvP1Name" />
+
+    <Button
+        android:id="@+id/btnP1_3"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP1_3OnClick"
+        android:text="@string/_3Pontos"
+        app:layout_constraintStart_toEndOf="@+id/btnP1_1"
+        app:layout_constraintTop_toBottomOf="@+id/tvP1Name" />
+
+    <Button
+        android:id="@+id/btnP1_6"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP1_6OnClick"
+        android:text="@string/_6Pontos"
+        app:layout_constraintStart_toEndOf="@+id/btnP1_3"
+        app:layout_constraintTop_toBottomOf="@+id/tvP1Name" />
+
+    <Button
+        android:id="@+id/btnP1_9"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP1_9OnClick"
+        android:text="@string/_9Pontos"
+        app:layout_constraintStart_toEndOf="@+id/btnP1_6"
+        app:layout_constraintTop_toBottomOf="@+id/tvP1Name" />
+
+    <Button
+        android:id="@+id/btnP1_12"
+        android:layout_width="75dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP1_12OnClick"
+        android:text="@string/_12Pontos"
+        app:layout_constraintStart_toEndOf="@+id/btnP1_9"
+        app:layout_constraintTop_toBottomOf="@+id/tvP1Name" />
+
+    <TextView
+        android:id="@+id/tvP2Name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:layout_marginEnd="2dp"
+        android:text="@string/jogador_2"
+        app:layout_constraintEnd_toStartOf="@+id/tvP2Pontos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnP1_1" />
+
+    <TextView
+        android:id="@+id/tvP2Pontos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="@string/_00Ponto"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvP2Name"
+        app:layout_constraintTop_toBottomOf="@+id/btnP1_1"
+        tools:text="Pontos" />
+
+    <Button
+        android:id="@+id/btnP2_1"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP2_1OnClick"
+        android:text="@string/_1Ponto"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvP2Name" />
+
+    <Button
+        android:id="@+id/btnP2_3"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP2_3OnClick"
+        android:text="@string/_3Pontos"
+        app:layout_constraintStart_toEndOf="@+id/btnP2_1"
+        app:layout_constraintTop_toBottomOf="@+id/tvP2Name" />
+
+    <Button
+        android:id="@+id/btnP2_6"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP2_6OnClick"
+        android:text="@string/_6Pontos"
+        app:layout_constraintStart_toEndOf="@+id/btnP2_3"
+        app:layout_constraintTop_toBottomOf="@+id/tvP2Name" />
+
+    <Button
+        android:id="@+id/btnP2_9"
+        android:layout_width="65dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP2_9OnClick"
+        android:text="@string/_9Pontos"
+        app:layout_constraintStart_toEndOf="@+id/btnP2_6"
+        app:layout_constraintTop_toBottomOf="@+id/tvP2Name" />
+
+    <Button
+        android:id="@+id/btnP2_12"
+        android:layout_width="75dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnP2_12OnClick"
+        android:text="@string/_12Pontos"
+        app:layout_constraintStart_toEndOf="@+id/btnP2_9"
+        app:layout_constraintTop_toBottomOf="@+id/tvP2Name" />
+
+    <Button
+        android:id="@+id/btnHistJogadas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="24dp"
+        android:onClick="btnHistJogadasOnClick"
+        android:text="@string/hist_de_jogadas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnP2_1" />
+
+    <Button
+        android:id="@+id/btnZerarHistorico"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnZerarHistoricoOnClick"
+        android:text="@string/zerar_hist_rico"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnHistJogadas" />
+
+    <Button
+        android:id="@+id/btnInformarNomes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:onClick="btnInformarNomesOnClick"
+        android:text="@string/informar_nomes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnZerarHistorico" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
